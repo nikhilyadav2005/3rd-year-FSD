@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Object
+        const student = {
+            name: "Nikhil",
+            class: 10,
+            fee: 20000,
+            add: "ABES",
+        }
+        document.write("<br> Name is: " + student.name);
+        document.write("<br> Class is: " + student.class);
+        document.write("<br> Fee is: " + student.fee);
+        document.write("<br> Address is: " + student.add);  
+        for (let key in student) {
+            document.write("<br> " + key + ": " + student[key]);    
+        }
+    </script>
+    
+</body>
+</html>

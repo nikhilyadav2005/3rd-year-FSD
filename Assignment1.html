@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Online Shop</title>
+
+    <style>
+        .shop {
+            width: 300px;
+            height: 300px;
+            border: 2px solid black;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+    </style>
+
+</head>
+
+<body>
+<center>
+    <div class="shop">
+
+        <h2>Online Shop</h2>
+
+        <p>Tea : ₹100</p>
+        <p>Coffee : ₹200</p>
+        <p>Rice : ₹500</p>
+        <p>Aata : ₹700</p>
+
+        <button onclick="buy()">Buy Now</button>
+
+    </div>
+</center>
+
+    <script>
+
+        function buy() {
+
+            let product = prompt("Enter the product name");
+            let quantity = prompt("Enter the quantity");
+
+            let price;
+
+            if (product == "Tea") {
+                price = 100;
+            }
+            else if (product == "Coffee") {
+                price = 200;
+            }
+            else if (product == "Rice") {
+                price = 500;
+            }
+            else if (product == "Aata") {
+                price = 700;
+            }
+
+            let total = price * quantity;
+
+            document.write(`
+                <div style="
+                    width:200px;
+                    height:100px;
+                    border:2px solid black;
+                    padding:10px;
+                    box-sizing:border-box;
+                ">
+                    Product = ${product}<br>
+                    Quantity = ${quantity}<br>
+                    Total Amount = ₹${total}
+                </div>
+            `);
+        }
+
+    </script>
+
+</body>
+</html>
